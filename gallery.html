@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand fw-bold">Tech Community</a>
+    <div>
+      <a class="btn btn-outline-light btn-sm me-2" href="./index.html">Home</a>
+      <a class="btn btn-outline-light btn-sm me-2" href="./form.html">Join</a>
+      <a class="btn btn-outline-light btn-sm" href="./gallery.html">Gallery</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5">
+
+  <!-- HEADER -->
+  <div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+      <div class="card text-center mb-4">
+        <div class="card-body">
+          <h2>Gallery</h2>
+          <p>Berisi berbagai media menarik seputar teknologi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="row justify-content-center">
+    <div class="col-md-10 col-lg-9">
+
+      <div class="row g-3">
+
+        <!-- GAMBAR -->
+        <div class="col-md-5">
+          <div class="card text-center h-100">
+            <div class="card-body">
+              <h6>Gambar</h6>
+
+              <img id="gambar" src="images/coding1.jpg" class="img-fluid mb-2 rounded">
+
+              <div class="d-flex justify-content-center gap-2">
+                <button onclick="gantiGambar()" class="btn btn-secondary btn-sm">
+                  Ganti
+                </button>
+
+                <button onclick="infoGambar()" class="btn btn-info btn-sm text-white">
+                  Info
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO -->
+        <div class="col-md-7">
+          <div class="card h-100">
+            <div class="card-body">
+              <h6>Video</h6>
+
+              <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube.com/embed/D_ILGHK4zHM"
+                  allowfullscreen>
+                </iframe>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- AUDIO -->
+      <div class="card mt-3">
+        <div class="card-body d-flex align-items-center justify-content-between">
+
+          <!-- Info Lagu -->
+          <div>
+            <strong>harinezumi</strong><br>
+            <small class="text-muted">waera</small>
+          </div>
+
+          <!-- Slider -->
+          <div class="flex-grow-1 mx-3">
+            <input type="range" id="seekBar" value="0" class="form-range">
+            <small id="time" class="text-muted">0:00 / 0:00</small>
+          </div>
+
+          <!-- Buttons -->
+          <div>
+            <button onclick="playAudio()" class="btn btn-success btn-sm">▶️</button>
+            <button onclick="pauseAudio()" class="btn btn-danger btn-sm">⏸️</button>
+          </div>
+
+        </div>
+      </div>
+
+      <audio id="audio" src="audio/song.mp3"></audio>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
