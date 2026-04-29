@@ -1,0 +1,35 @@
+body {
+  background: #eef2f7;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 3px solid #0d6efd;
+}
+
+/* Card */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  padding: 10px;
+}
+
+/* Image */
+img {
+  max-width: 250px;
+  border-radius: 10px;
+}
+
+.btn-outline-light:hover {
+  background-color: white;
+  color: #0d6efd;
+}
+
+.card-body small {
+  font-size: 12px;
+}
+
+input[type="range"] {
+  cursor: pointer;
+}
